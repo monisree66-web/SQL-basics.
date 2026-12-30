@@ -1,0 +1,67 @@
+
+1. Published posts with their authors
+title | author
+HTML forms | Meena
+Indexing basics | Meena
+CSS grid | Ravi
+SQL joins | Asha
+Python lists | Asha
+
+2. Posts with author and category
+title | author | category
+Python lists | Asha | Python
+SQL joins | Asha | Database
+CSS grid | Ravi | Web
+Decorators | Ravi | Python
+Indexing basics | Meena | Database
+HTML forms | Meena | Web
+
+3. Number of posts per author, including authors with none
+name | posts
+Asha | 2
+Ravi | 2
+Meena | 2
+Karan | 0
+
+4. Total views per category
+name | total_views
+Database | 510
+Web | 150
+Python | 120
+
+5. Comment count per post
+title | comments
+SQL joins | 3
+Python lists | 1
+CSS grid | 1
+Indexing basics | 1
+Decorators | 0
+HTML forms | 0
+
+6. Authors with more than 200 total views
+name | total_views
+Asha | 420
+Meena | 270
+
+7. Number of posts per tag
+name | posts
+backend | 4
+beginner | 3
+frontend | 2
+
+8. Posts that have no comments
+title
+Decorators
+HTML forms
+
+9. Average views of published posts per author
+name | avg_views
+Asha | 210.0
+Ravi | 90.0
+Meena | 135.0
+
+10. Posts per month and their views
+month | posts | views
+2026-10 | 2 | 420
+2026-11 | 3 | 300
+2026-12 | 1 | 60
